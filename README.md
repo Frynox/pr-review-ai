@@ -1,4 +1,5 @@
 # PR Review AI
+> A Frynox product
 
 An AI-powered code review tool built with Next.js 14, GPT-4o, and the GitHub REST API. Paste any public GitHub PR URL and get instant, structured feedback — inline issue comments, severity ratings, per-file assessments, and a final verdict.
 

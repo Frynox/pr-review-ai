@@ -266,7 +266,7 @@ export default function HomePage() {
       </main>
 
       <footer className="relative z-10 border-t py-5 text-center text-sm" style={{ borderColor: 'var(--border)', color: 'var(--text-3)', fontFamily: 'var(--font-code)', fontSize: '0.75rem' }}>
-        PR Review AI &nbsp;·&nbsp; GPT-4o + GitHub REST API
+        a <span style={{ color: 'var(--text-2)', fontWeight: 600 }}>Frynox</span> product &nbsp;·&nbsp; PR Review AI &nbsp;·&nbsp; GPT-4o + GitHub REST API
       </footer>
     </div>
   )

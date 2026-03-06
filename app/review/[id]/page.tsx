@@ -232,6 +232,9 @@ export default function ReviewPage() {
             <span style={{ fontFamily: 'var(--font-display)', fontWeight: 700, color: 'var(--text-1)', fontSize: '0.95rem' }}>
               PR Review AI
             </span>
+            <span style={{ fontSize: '0.7rem', color: 'var(--text-3)', fontFamily: 'var(--font-code)', paddingLeft: '4px' }}>
+              by Frynox
+            </span>
           </div>
         </div>
 
